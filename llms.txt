@@ -1,0 +1,9 @@
+# /Rayyan's Event Planners/
+
+Canonical Origin: https://haseeb-demo.github.io/rayyan-s-event-planners
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/rayyan-s-event-planners/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/rayyan-s-event-planners/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/rayyan-s-event-planners/robots.txt): Crawler rules and permissions.
